@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:53:55.014Z",
+  "updatedAt": "2027-01-01T18:59:39.923Z",
   "tickets": [
     {
       "ticketId": "DV-2027-4553a0bed5ce",
@@ -9,6 +9,22 @@
       "status": "OPEN",
       "createdAt": "2027-01-01T18:53:45.045Z",
       "updatedAt": "2027-01-01T18:53:52.382Z",
+      "publicDescription": "Synthetic public description for automated verification.",
+      "publicReplies": [
+        {
+          "author": "DerpiViewer test",
+          "body": "Synthetic public reply.",
+          "createdAt": "2027-01-01T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "ticketId": "DV-2027-49f40cdce91c",
+      "title": "Synthetic Pages publication verification",
+      "category": "FEATURE",
+      "status": "OPEN",
+      "createdAt": "2027-01-01T18:58:19.037Z",
+      "updatedAt": "2027-01-01T18:59:37.990Z",
       "publicDescription": "Synthetic public description for automated verification.",
       "publicReplies": [
         {
