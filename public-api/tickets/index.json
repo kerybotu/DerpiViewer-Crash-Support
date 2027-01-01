@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:59:39.923Z",
+  "updatedAt": "2027-01-01T18:59:52.139Z",
   "tickets": [
     {
       "ticketId": "DV-2027-4553a0bed5ce",
@@ -24,7 +24,7 @@
       "category": "FEATURE",
       "status": "OPEN",
       "createdAt": "2027-01-01T18:58:19.037Z",
-      "updatedAt": "2027-01-01T18:59:37.990Z",
+      "updatedAt": "2027-01-01T18:59:49.891Z",
       "publicDescription": "Synthetic public description for automated verification.",
       "publicReplies": [
         {
