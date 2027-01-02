@@ -1,0 +1,16 @@
+{
+  "ticketId": "DV-2027-cf2b46f3c691",
+  "title": "如Offline＿test＿API24Offline_feedback_test,Description_test",
+  "category": "BUG",
+  "status": "INVESTIGATING",
+  "createdAt": "2027-01-02T06:03:07.140Z",
+  "updatedAt": "2027-01-02T06:04:35.865Z",
+  "publicDescription": "Synthetic Android API 24 feedback verification.",
+  "publicReplies": [
+    {
+      "author": "DerpiViewer test",
+      "body": "Synthetic public reply for device verification.",
+      "createdAt": "2027-01-02T14:05:00Z"
+    }
+  ]
+}
