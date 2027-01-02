@@ -1,16 +1,16 @@
 {
-  "publicDescription": "Synthetic Android API 24 feedback verification.",
-  "title": "Synthetic Android API 24 feedback verification",
-  "updatedAt": "2027-01-02T06:04:35.865Z",
   "ticketId": "DV-2027-cf2b46f3c691",
-  "createdAt": "2027-01-02T06:03:07.140Z",
+  "title": "如Offline＿test＿API24Offline_feedback_test,Description_test",
   "category": "BUG",
+  "status": "IN_PROGRESS",
+  "createdAt": "2027-01-02T06:03:07.140Z",
+  "updatedAt": "2027-01-02T07:14:55.413Z",
+  "publicDescription": "Synthetic Android API 24 regression ticket.",
   "publicReplies": [
     {
       "author": "DerpiViewer test",
-      "createdAt": "2027-01-02T14:05:00Z",
-      "body": "Synthetic public reply for device verification."
+      "body": "Verified public reply from server publishing.",
+      "createdAt": "2027-01-02T07:14:55.253Z"
     }
-  ],
-  "status": "INVESTIGATING"
+  ]
 }
